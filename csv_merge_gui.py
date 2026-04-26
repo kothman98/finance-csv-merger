@@ -1,15 +1,10 @@
 import csv
 import os
-import sys
 import tkinter as tk
 from datetime import datetime, date
-from pathlib import Path
 from tkinter import filedialog
 
-# Ensure the finance module is importable when running this script directly
-sys.path.insert(0, str(Path(__file__).parent))
-
-from finance.matching.ids import generate_transaction_id
+from finance_ids import generate_transaction_id
 
 MEMO_COLUMN = "Memo"
 
