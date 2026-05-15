@@ -5,3 +5,4 @@ venv/
 sample_merged_files/
 *.csv
 .env
+config.toml
